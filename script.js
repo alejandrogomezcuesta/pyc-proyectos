@@ -8,7 +8,7 @@ function renderProjects(projects) {
     const card = document.createElement("a");
     const titleText = project.titulo || "Título por añadir";
     card.className = "project-card";
-    card.href = `./${encodeURIComponent(project.dir)}/index.html`;
+    card.href = `./jugar.html?dir=${encodeURIComponent(project.dir)}`;
     card.setAttribute("aria-label", `Jugar a ${titleText}, de ${project.alumno}`);
 
     const topLine = document.createElement("div");

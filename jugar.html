@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11111b">
+  <title>Jugar — Arcade de clase</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="player.css">
+  <script src="jugar.js" defer></script>
+</head>
+<body class="player-body">
+  <div class="player-page">
+    <header class="player-header">
+      <a class="player-back" href="./index.html#juegos">
+        <span aria-hidden="true">←</span> Volver al menú principal
+      </a>
+      <h1 class="player-title" id="game-title">Arcade de clase</h1>
+    </header>
+
+    <main class="player-main">
+      <p class="player-status" id="player-status" role="status" aria-live="polite">Cargando juego…</p>
+      <div class="player-frame-wrap">
+        <iframe
+          class="player-frame"
+          id="game-frame"
+          title="Videojuego"
+          allow="autoplay; gamepad; fullscreen 'none'"
+          hidden
+        ></iframe>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
