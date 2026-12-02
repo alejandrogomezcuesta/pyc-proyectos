@@ -40,5 +40,17 @@
     "titulo": "Elección de personaje",
     "descripcion": "",
     "alumno": "Santos Sánchez"
+  },
+  {
+    "dir": "jose-flores",
+    "titulo": "Goku al rescate",
+    "descripcion": "",
+    "alumno": "José Flores"
+  },
+  {
+    "dir": "pablo-ibanez",
+    "titulo": "Mensajero paquetero",
+    "descripcion": "",
+    "alumno": "Pablo Ibáñez"
   }
 ]
